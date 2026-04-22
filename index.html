@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>McKillans HF1 — Wholesale Application Form Blueprint</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --red: #D42B2B;
+  --red2: #FF3333;
+  --dark: #0D0D0D;
+  --dark2: #141414;
+  --dark3: #1C1C1C;
+  --dark4: #242424;
+  --border: #2E2E2E;
+  --border2: #3A3A3A;
+  --muted: #777;
+  --silver: #AAAAAA;
+  --light: #E0E0E0;
+  --white: #F5F5F5;
+  --gold: #F0B429;
+  --green: #27A869;
+  --blue: #3B82F6;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--dark);
+  color:var(--white);
+  font-family:'Barlow',sans-serif;
+  font-size:15px;
+  line-height:1.6;
+}
+
+/* ── TOP HEADER ── */
+.topbar{
+  background:var(--red);
+  padding:10px 40px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,0.9);
+}
+nav{
+  background:var(--dark2);
+  border-bottom:1px solid var(--border);
+  padding:16px 40px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.nav-logo{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:26px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;
+}
+.nav-logo em{color:var(--red);font-style:normal}
+.nav-badge{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);
+}
+.nav-tag{
+  background:var(--dark3);border:1px solid var(--border2);
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--silver);padding:6px 16px;
+}
+
+/* ── PAGE HERO ── */
+.page-hero{
+  background:var(--dark2);
+  border-bottom:1px solid var(--border);
+  padding:64px 40px 56px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.page-hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(212,43,43,0.1) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-label{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--red);display:flex;align-items:center;justify-content:center;gap:12px;
+  margin-bottom:16px;
+}
+.hero-label::before,.hero-label::after{content:'';width:32px;height:1px;background:var(--red)}
+.page-hero h1{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(42px,5vw,68px);font-weight:900;letter-spacing:.03em;text-transform:uppercase;
+  line-height:.95;margin-bottom:16px;
+  position:relative;z-index:1;
+}
+.page-hero h1 em{color:var(--red);font-style:normal;display:block}
+.page-hero p{
+  font-size:16px;color:var(--silver);max-width:600px;margin:0 auto;
+  line-height:1.65;position:relative;z-index:1;
+}
+
+/* ── LAYOUT ── */
+.main{max-width:1100px;margin:0 auto;padding:0 40px 100px}
+
+/* ── SECTION TITLES ── */
+.sec-label{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:10px;
+}
+.sec-label::after{content:'';flex:1;max-width:48px;height:1px;background:var(--red)}
+.sec-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(30px,3.5vw,46px);font-weight:900;letter-spacing:.04em;text-transform:uppercase;
+  line-height:1;margin-bottom:10px;
+}
+.sec-sub{font-size:14px;color:var(--silver);line-height:1.6;margin-bottom:36px;max-width:640px}
+.sec-sub strong{color:var(--light)}
+
+/* ── INSTRUCTION BOX ── */
+.instruction-box{
+  background:var(--dark3);
+  border:1px solid var(--border2);
+  border-left:3px solid var(--gold);
+  padding:24px 28px;
+  margin-bottom:48px;
+}
+.instruction-box h3{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:10px;
+}
+.instruction-box p{font-size:14px;color:var(--silver);line-height:1.7;margin-bottom:8px}
+.instruction-box p:last-child{margin:0}
+.instruction-box strong{color:var(--light)}
+
+/* ── SECTION CARD ── */
+.form-section{
+  border:1px solid var(--border);
+  border-radius:0;
+  overflow:hidden;
+  margin-bottom:16px;
+}
+.form-section-header{
+  background:var(--dark2);
+  border-bottom:1px solid var(--border);
+  padding:18px 28px;
+  display:flex;align-items:center;gap:14px;
+  cursor:pointer;
+  user-select:none;
+}
+.form-section-header:hover{background:var(--dark3)}
+.section-num{
+  width:30px;height:30px;border-radius:0;
+  background:var(--red);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:14px;font-weight:800;color:#fff;
+  flex-shrink:0;
+}
+.section-title-text{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:18px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  flex:1;
+}
+.section-count{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);
+}
+.section-toggle{
+  font-size:18px;color:var(--muted);transition:transform .25s;
+}
+.form-section.open .section-toggle{transform:rotate(180deg)}
+.form-section-body{
+  display:none;
+  padding:0;
+  background:var(--dark);
+}
+.form-section.open .form-section-body{display:block}
+
+/* ── QUESTION CARD ── */
+.q-card{
+  border-bottom:1px solid var(--border);
+  padding:28px 32px;
+  position:relative;
+}
+.q-card:last-child{border-bottom:none}
+.q-card:hover{background:rgba(255,255,255,0.01)}
+.q-header{display:flex;align-items:flex-start;gap:14px;margin-bottom:10px}
+.q-num{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:11px;font-weight:700;letter-spacing:.1em;
+  color:var(--red);flex-shrink:0;padding-top:2px;
+}
+.q-text{
+  font-size:15px;font-weight:600;color:var(--white);line-height:1.45;
+  flex:1;
+}
+.q-badges{display:flex;gap:6px;flex-wrap:wrap;margin-left:26px;margin-bottom:10px}
+.badge{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 10px;
+}
+.badge-req{background:rgba(212,43,43,0.15);border:1px solid rgba(212,43,43,0.3);color:#ff8080}
+.badge-opt{background:rgba(55,130,246,0.1);border:1px solid rgba(55,130,246,0.3);color:#7bb3f8}
+.badge-type{background:var(--dark3);border:1px solid var(--border2);color:var(--silver)}
+.badge-key{background:rgba(240,180,41,0.1);border:1px solid rgba(240,180,41,0.3);color:#f0c050}
+
+.q-purpose{
+  margin-left:26px;
+  font-size:13px;color:var(--muted);font-style:italic;
+  margin-bottom:12px;line-height:1.55;
+}
+
+/* Answer options */
+.q-options{margin-left:26px;margin-top:8px}
+.q-options-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--silver);margin-bottom:8px;
+}
+.option-list{display:flex;flex-direction:column;gap:4px}
+.option-item{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:13px;color:var(--silver);
+  padding:6px 12px;
+  background:var(--dark3);
+  border-left:2px solid var(--border2);
+  line-height:1.45;
+}
+.option-item.highlight{
+  border-left-color:var(--red);
+  background:rgba(212,43,43,0.04);
+  color:var(--light);
+}
+.opt-marker{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:11px;font-weight:700;color:var(--red);
+  flex-shrink:0;padding-top:1px;width:18px;
+}
+
+/* Instruction note */
+.q-note{
+  margin-left:26px;margin-top:12px;
+  background:var(--dark3);
+  border:1px solid var(--border);
+  border-left:2px solid var(--gold);
+  padding:10px 14px;
+  font-size:12px;color:var(--silver);line-height:1.6;
+}
+.q-note strong{color:var(--gold)}
+
+/* ── CONDITIONAL LOGIC BOX ── */
+.logic-box{
+  margin-left:26px;margin-top:10px;
+  background:rgba(55,130,246,0.05);
+  border:1px solid rgba(55,130,246,0.2);
+  padding:10px 14px;
+  font-size:12px;color:var(--silver);line-height:1.6;
+}
+.logic-box strong{color:#7bb3f8}
+
+/* ── SETUP GUIDE ── */
+.setup-section{
+  background:var(--dark2);
+  border:1px solid var(--border);
+  padding:40px;
+  margin-top:60px;
+}
+.setup-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:24px;margin-top:28px;
+}
+.setup-card{
+  background:var(--dark3);
+  border:1px solid var(--border);
+  padding:24px;
+}
+.setup-card h4{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--white);margin-bottom:12px;
+}
+.setup-card ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.setup-card li{
+  font-size:13px;color:var(--silver);line-height:1.5;
+  padding-left:16px;position:relative;
+}
+.setup-card li::before{
+  content:'→';position:absolute;left:0;
+  font-size:11px;color:var(--red);font-weight:700;
+}
+
+/* ── SUMMARY TABLE ── */
+.summary-table{
+  width:100%;border-collapse:collapse;
+  margin-top:28px;
+}
+.summary-table thead tr{
+  background:var(--dark3);
+  border-bottom:1px solid var(--border2);
+}
+.summary-table thead td{
+  padding:12px 18px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);
+}
+.summary-table tbody tr{
+  border-bottom:1px solid var(--border);
+  transition:background .15s;
+}
+.summary-table tbody tr:hover{background:var(--dark3)}
+.summary-table tbody td{
+  padding:11px 18px;
+  font-size:13px;color:var(--silver);
+  vertical-align:middle;
+}
+.summary-table tbody td:first-child{
+  font-weight:600;color:var(--light);width:32px;
+  font-family:'Barlow Condensed',sans-serif;
+}
+.summary-table tbody td:nth-child(2){color:var(--white)}
+
+/* ── CTA BLOCK ── */
+.cta-block{
+  background:linear-gradient(135deg,var(--red) 0%,#8B1414 100%);
+  padding:48px;text-align:center;
+  margin-top:60px;
+}
+.cta-block h2{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:40px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;
+  margin-bottom:12px;line-height:1;
+}
+.cta-block p{font-size:15px;opacity:.85;margin-bottom:24px;line-height:1.6}
+.cta-email{
+  display:inline-block;
+  background:rgba(0,0,0,0.3);
+  border:1px solid rgba(255,255,255,0.2);
+  padding:14px 32px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:20px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:#fff;text-decoration:none;
+  transition:background .2s;
+}
+.cta-email:hover{background:rgba(0,0,0,0.5)}
+
+/* ── SCROLL TO TOP ── */
+.scroll-top{
+  position:fixed;bottom:32px;right:32px;
+  background:var(--red);
+  width:40px;height:40px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;cursor:pointer;z-index:100;
+  text-decoration:none;color:#fff;
+  clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);
+}
+
+/* ── PROGRESS BAR ── */
+.progress-bar{
+  position:sticky;top:0;z-index:99;
+  height:3px;background:var(--border);
+}
+.progress-fill{
+  height:100%;background:var(--red);width:0%;
+  transition:width .1s;
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  nav,topbar,.main,nav{padding-left:20px;padding-right:20px}
+  .page-hero{padding:48px 20px 40px}
+  .setup-grid{grid-template-columns:1fr}
+  .q-card{padding:20px 20px}
+  .form-section-header{padding:14px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar"><div class="progress-fill" id="progress"></div></div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <span>McKillans HF1 · Wholesale Partner Program</span>
+  <span>wholesale@mckilllans.com · Applications Reviewed Within 24 Hours</span>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Mc<em>K</em>illans</div>
+  <div class="nav-badge">Wholesale Application · Google Form Blueprint</div>
+  <div class="nav-tag">Internal Use</div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="hero-label">For Internal Setup</div>
+  <h1>Google Form<br/><em>Question Blueprint</em></h1>
+  <p>Complete question-by-question guide to build the McKillans HF1 wholesale application form — including field types, answer options, instructions, and conditional logic.</p>
+</div>
+
+<div class="main">
+
+  <!-- ── SETUP INSTRUCTIONS ── -->
+  <div style="padding-top:60px;padding-bottom:0">
+    <div class="sec-label">Before You Build</div>
+    <div class="sec-title">Form Setup Instructions</div>
+    <p class="sec-sub">Configure these settings in Google Forms <strong>before adding any questions.</strong></p>
+  </div>
+
+  <div class="instruction-box">
+    <h3>📋 Google Form Header Settings</h3>
+    <p><strong>Form Title:</strong> McKillans HF1 — Wholesale Partner Application</p>
+    <p><strong>Form Description (shown at top of form):</strong><br/>
+    "Thank you for your interest in becoming a McKillans wholesale partner. Please complete all required fields as accurately as possible. Applications are reviewed within 24 hours. Incomplete submissions may delay your approval. By submitting this form, you confirm that you are applying for commercial reseller purposes only."</p>
+    <p><strong>Confirmation Message (shown after submit):</strong><br/>
+    "Application received! Our team reviews all submissions within 24 hours. You'll hear from us at the email address you provided. In the meantime, feel free to email wholesale@mckilllans.com with any questions."</p>
+    <p><strong>Settings → Responses:</strong> Turn on "Collect email addresses" · Enable "Send responders a copy of their response"</p>
+    <p><strong>Settings → Presentation:</strong> Turn on "Show progress bar" · Turn on "Shuffle question order" = OFF (keep order)</p>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 1 — CONTACT INFO
+  ════════════════════════════════════ -->
+  <div class="form-section open">
+    <div class="form-section-header" onclick="toggle(this)">
+      <div class="section-num">1</div>
+      <div class="section-title-text">Contact & Identity</div>
+      <div class="section-count">7 Questions</div>
+      <div class="section-toggle">▾</div>
+    </div>
+    <div class="form-section-body">
+
+      <!-- Q1 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q1</span>
+          <span class="q-text">What is your full name?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Short Answer</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Used for account creation and all official communications.</div>
+        <div class="q-note"><strong>Placeholder text:</strong> e.g. "John Smith" &nbsp;·&nbsp; <strong>Validation:</strong> Minimum 2 characters</div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q2</span>
+          <span class="q-text">What is your business or trading name? (if different from your personal name)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional</span>
+          <span class="badge badge-type">Short Answer</span>
+        </div>
+        <div class="q-purpose">Helps us address communications correctly and identify reseller storefronts.</div>
+        <div class="q-note"><strong>Placeholder:</strong> e.g. "ProDetail Supplies LLC" or "N/A if sole trader"</div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q3</span>
+          <span class="q-text">What is your email address?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Short Answer (Email)</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Primary contact for approval notification, wholesale agreement, and invoicing.</div>
+        <div class="q-note"><strong>Validation:</strong> Set Google Forms email validation. <strong>Placeholder:</strong> e.g. "you@business.com"</div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q4</span>
+          <span class="q-text">What is your WhatsApp number? (include country code)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional — Strongly Recommended</span>
+          <span class="badge badge-type">Short Answer</span>
+        </div>
+        <div class="q-purpose">Enables faster approvals and direct communication for urgent order queries. International applicants especially encouraged to provide this.</div>
+        <div class="q-note"><strong>Placeholder:</strong> e.g. "+1 555 123 4567" or "+44 7911 123456" &nbsp;·&nbsp; Include country code for international resellers</div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q5</span>
+          <span class="q-text">What country and state / region are you based in?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Short Answer</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Used to determine shipping eligibility, delivery time estimates, and regional pricing.</div>
+        <div class="q-note"><strong>Placeholder:</strong> e.g. "United States — Texas" or "United Kingdom — London" &nbsp;·&nbsp; Note: Free US shipping applies. International shipping calculated separately.</div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q6</span>
+          <span class="q-text">Please share any social media profiles for your business (Instagram, TikTok, Facebook, YouTube, X/Twitter)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional</span>
+          <span class="badge badge-type">Paragraph (Long Answer)</span>
+        </div>
+        <div class="q-purpose">Helps us understand your audience reach and may unlock co-marketing opportunities and early product access.</div>
+        <div class="q-note">
+          <strong>Instructions shown inside field:</strong><br/>
+          "List any handles or URLs — one per line. For example:<br/>
+          Instagram: @yourhandle<br/>
+          TikTok: @yourhandle<br/>
+          YouTube: youtube.com/yourchannel<br/>
+          Leave blank if not applicable."
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q7</span>
+          <span class="q-text">How did you hear about the McKillans Wholesale Program?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Tracks which acquisition channels are converting — used to optimise marketing spend.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Email campaign / newsletter</div>
+            <div class="option-item"><span class="opt-marker">B</span> TikTok (organic video)</div>
+            <div class="option-item"><span class="opt-marker">C</span> Instagram</div>
+            <div class="option-item"><span class="opt-marker">D</span> YouTube</div>
+            <div class="option-item"><span class="opt-marker">E</span> Google search</div>
+            <div class="option-item"><span class="opt-marker">F</span> Referral from another reseller</div>
+            <div class="option-item highlight"><span class="opt-marker">G</span> Other (please specify) → add "Other" with open text field</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 2 — PLATFORM & BUSINESS
+  ════════════════════════════════════ -->
+  <div class="form-section open">
+    <div class="form-section-header" onclick="toggle(this)">
+      <div class="section-num">2</div>
+      <div class="section-title-text">Selling Platform & Business Type</div>
+      <div class="section-count">6 Questions</div>
+      <div class="section-toggle">▾</div>
+    </div>
+    <div class="form-section-body">
+
+      <!-- Q8 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q8</span>
+          <span class="q-text">Which platform(s) do you primarily sell on? (Select all that apply)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Checkboxes (Multi-Select)</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Determines which listing assets (Amazon copy, eBay templates, Shopify descriptions) to include in your welcome pack.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">✓</span> Amazon (FBA or FBM)</div>
+            <div class="option-item highlight"><span class="opt-marker">✓</span> eBay</div>
+            <div class="option-item highlight"><span class="opt-marker">✓</span> Shopify / own website</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Walmart Marketplace</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Etsy</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Facebook / Instagram Shop</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Physical retail store</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Auto detailing business (direct to customer)</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Dropshipping (no warehouse)</div>
+            <div class="option-item highlight"><span class="opt-marker">✓</span> Other (specify below)</div>
+          </div>
+        </div>
+        <div class="q-note"><strong>Note:</strong> Add a follow-up short answer field: "If 'Other', please describe your selling channel"</div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q9</span>
+          <span class="q-text">What best describes your business type?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Helps segment applicants for targeted support and appropriate tier recommendation.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Sole trader / individual reseller</div>
+            <div class="option-item"><span class="opt-marker">B</span> Small business (1–5 staff)</div>
+            <div class="option-item"><span class="opt-marker">C</span> Medium business (6–50 staff)</div>
+            <div class="option-item"><span class="opt-marker">D</span> Auto detailing / car care service business</div>
+            <div class="option-item"><span class="opt-marker">E</span> Equipment or tool retailer</div>
+            <div class="option-item"><span class="opt-marker">F</span> Dropshipper / no physical stock</div>
+            <div class="option-item highlight"><span class="opt-marker">G</span> I am just starting out / pre-revenue</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q10</span>
+          <span class="q-text">Do you currently sell pressure washers, car care, or automotive products?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Gauges product category familiarity and helps our team tailor onboarding support.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Yes — pressure washers / car care specifically</div>
+            <div class="option-item"><span class="opt-marker">B</span> Yes — other automotive or power tools</div>
+            <div class="option-item"><span class="opt-marker">C</span> Yes — general home / garden equipment</div>
+            <div class="option-item"><span class="opt-marker">D</span> No — this would be a new product category for me</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q11 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q11</span>
+          <span class="q-text">Please share the URL of your main storefront or selling profile (Amazon store, eBay shop, website, etc.)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional — Highly Encouraged</span>
+          <span class="badge badge-type">Short Answer (URL)</span>
+        </div>
+        <div class="q-purpose">Allows our team to verify your selling history and seller metrics, which may fast-track your approval.</div>
+        <div class="q-note">
+          <strong>Placeholder:</strong> e.g. "amazon.com/shops/yourname" or "yourstore.myshopify.com" or "ebay.com/usr/yourname"<br/>
+          <strong>Instructions:</strong> If you have multiple storefronts, share your primary one. Additional links can be added in the notes field at the end.
+        </div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q12</span>
+          <span class="q-text">How long have you been selling products online or through your current channels?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Provides context on seller experience level and helps set expectations for onboarding support needed.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Less than 6 months (new seller)</div>
+            <div class="option-item"><span class="opt-marker">B</span> 6 months – 1 year</div>
+            <div class="option-item"><span class="opt-marker">C</span> 1 – 3 years</div>
+            <div class="option-item highlight"><span class="opt-marker">D</span> 3 – 5 years</div>
+            <div class="option-item highlight"><span class="opt-marker">E</span> 5+ years</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q13</span>
+          <span class="q-text">What is your average monthly product revenue (all channels combined)?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Critical for assessing volume potential and determining appropriate tier recommendation. Not used to disqualify — even new sellers are welcome.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Pre-revenue / just starting</div>
+            <div class="option-item"><span class="opt-marker">B</span> Under $1,000 / month</div>
+            <div class="option-item"><span class="opt-marker">C</span> $1,000 – $5,000 / month</div>
+            <div class="option-item highlight"><span class="opt-marker">D</span> $5,000 – $20,000 / month</div>
+            <div class="option-item highlight"><span class="opt-marker">E</span> $20,000 – $50,000 / month</div>
+            <div class="option-item highlight"><span class="opt-marker">F</span> $50,000+ / month</div>
+            <div class="option-item"><span class="opt-marker">G</span> Prefer not to say</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 3 — ORDER INTENT
+  ════════════════════════════════════ -->
+  <div class="form-section open">
+    <div class="form-section-header" onclick="toggle(this)">
+      <div class="section-num">3</div>
+      <div class="section-title-text">Order Intent & Volume</div>
+      <div class="section-count">5 Questions</div>
+      <div class="section-toggle">▾</div>
+    </div>
+    <div class="form-section-body">
+
+      <!-- Q14 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q14</span>
+          <span class="q-text">Which wholesale tier are you most interested in?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Primary routing question — determines which product information and pricing sheet to include in the approval email.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Machine Only — $297/unit · Min 15 units · MSRP $350</div>
+            <div class="option-item highlight"><span class="opt-marker">B</span> Starter Kit — $467/unit · Min 10 units · MSRP $549 ⭐ Most Popular</div>
+            <div class="option-item"><span class="opt-marker">C</span> Ultimate Kit — $552/unit · Min 5 units · MSRP $649</div>
+            <div class="option-item"><span class="opt-marker">D</span> Undecided — please advise based on my volume</div>
+          </div>
+        </div>
+        <div class="q-note"><strong>Instruction below question:</strong> "Not sure which tier? Select 'Undecided' and our team will recommend the best fit based on your estimated monthly volume."</div>
+      </div>
+
+      <!-- Q15 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q15</span>
+          <span class="q-text">How many units of the HF1 do you estimate selling per month?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Core data point for our team — determines volume discount eligibility and stock allocation priority.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> 1 – 5 units / month (testing the product)</div>
+            <div class="option-item"><span class="opt-marker">B</span> 5 – 10 units / month</div>
+            <div class="option-item highlight"><span class="opt-marker">C</span> 10 – 20 units / month</div>
+            <div class="option-item highlight"><span class="opt-marker">D</span> 20 – 50 units / month (volume discount tier)</div>
+            <div class="option-item highlight"><span class="opt-marker">E</span> 50+ units / month (priority partner)</div>
+            <div class="option-item"><span class="opt-marker">F</span> Not sure yet — depends on demand testing</div>
+          </div>
+        </div>
+        <div class="logic-box"><strong>Conditional Logic:</strong> If answer is D or E → show a follow-up note: "Excellent — you may qualify for our volume discount pricing. Our team will contact you with a custom quote."</div>
+      </div>
+
+      <!-- Q16 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q16</span>
+          <span class="q-text">How soon are you looking to place your first order?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Helps the team prioritise review order and plan stock allocation.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Immediately upon approval (within 48 hours)</div>
+            <div class="option-item highlight"><span class="opt-marker">B</span> Within 1 week</div>
+            <div class="option-item"><span class="opt-marker">C</span> Within 2–4 weeks</div>
+            <div class="option-item"><span class="opt-marker">D</span> 1–3 months (planning phase)</div>
+            <div class="option-item"><span class="opt-marker">E</span> Just researching for now</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q17 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q17</span>
+          <span class="q-text">How do you plan to fulfil orders? (Select all that apply)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Checkboxes (Multi-Select)</span>
+        </div>
+        <div class="q-purpose">Determines logistics support needed and whether dropshipping arrangements are required.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">✓</span> Hold stock myself (home / warehouse)</div>
+            <div class="option-item highlight"><span class="opt-marker">✓</span> Amazon FBA (ship to Amazon fulfilment centre)</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Third-party fulfilment (3PL warehouse)</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Dropship directly to customer (no stock held)</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Ship from my auto detailing / retail location</div>
+            <div class="option-item"><span class="opt-marker">✓</span> Unsure — would like guidance</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q18 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q18</span>
+          <span class="q-text">Do you require volume discount pricing for orders of 20+ units?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Flags high-volume prospects for a custom pricing conversation with the wholesale team.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item"><span class="opt-marker">A</span> Yes — I expect to order 20+ units regularly</div>
+            <div class="option-item"><span class="opt-marker">B</span> Possibly — depends on initial sell-through</div>
+            <div class="option-item"><span class="opt-marker">C</span> No — I'll start with minimum order quantities</div>
+          </div>
+        </div>
+        <div class="logic-box"><strong>Conditional Logic:</strong> If A → show message: "Our team will reach out with a custom volume pricing sheet within 24 hours of your application."</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 4 — SHIPPING & LOGISTICS
+  ════════════════════════════════════ -->
+  <div class="form-section open">
+    <div class="form-section-header" onclick="toggle(this)">
+      <div class="section-num">4</div>
+      <div class="section-title-text">Shipping & Logistics</div>
+      <div class="section-count">4 Questions</div>
+      <div class="section-toggle">▾</div>
+    </div>
+    <div class="form-section-body">
+
+      <!-- Q19 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q19</span>
+          <span class="q-text">What is your shipping / delivery address for wholesale orders? (Full address including ZIP / postcode)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Paragraph (Long Answer)</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">Required for delivery logistics, shipping quote generation, and order confirmation.</div>
+        <div class="q-note">
+          <strong>Instructions:</strong> "Please provide your full delivery address including street, city, state/county, ZIP/postcode, and country. If you ship to a fulfilment centre (e.g. Amazon FBA), enter that address. This can be updated later."
+        </div>
+      </div>
+
+      <!-- Q20 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q20</span>
+          <span class="q-text">Are you based in the United States?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Determines shipping cost applicability — free US shipping vs. international rate calculation.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Yes — contiguous US (free shipping applies)</div>
+            <div class="option-item"><span class="opt-marker">B</span> Yes — Alaska or Hawaii (additional shipping may apply)</div>
+            <div class="option-item"><span class="opt-marker">C</span> No — I am international (shipping rates will be quoted separately)</div>
+          </div>
+        </div>
+        <div class="logic-box"><strong>Conditional Logic:</strong> If C → show message: "International orders are welcome. Our team will provide an international shipping quote within 24 hours of your application approval."</div>
+      </div>
+
+      <!-- Q21 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q21</span>
+          <span class="q-text">Do you have any specific delivery requirements or restrictions? (loading dock, business hours only, etc.)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional</span>
+          <span class="badge badge-type">Paragraph (Long Answer)</span>
+        </div>
+        <div class="q-purpose">Prevents failed deliveries and logistics delays for commercial addresses.</div>
+        <div class="q-note"><strong>Placeholder:</strong> e.g. "Deliveries must arrive before 4pm weekdays" or "Loading dock required for pallets" or "Residential address — standard courier fine"</div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q22</span>
+          <span class="q-text">What is your preferred payment method for wholesale orders?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Helps the team prepare the appropriate invoicing and payment gateway options for your account.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Credit / debit card (online payment)</div>
+            <div class="option-item highlight"><span class="opt-marker">B</span> Bank transfer / ACH / wire</div>
+            <div class="option-item"><span class="opt-marker">C</span> PayPal</div>
+            <div class="option-item"><span class="opt-marker">D</span> Net 30 terms (subject to approval)</div>
+            <div class="option-item"><span class="opt-marker">E</span> Open to any — no preference</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 5 — MARKETING & COMPLIANCE
+  ════════════════════════════════════ -->
+  <div class="form-section open">
+    <div class="form-section-header" onclick="toggle(this)">
+      <div class="section-num">5</div>
+      <div class="section-title-text">Marketing, Compliance & Final Notes</div>
+      <div class="section-count">5 Questions</div>
+      <div class="section-toggle">▾</div>
+    </div>
+    <div class="form-section-body">
+
+      <!-- Q23 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q23</span>
+          <span class="q-text">Will you be listing the HF1 on Amazon, eBay, or other marketplaces under your own seller account?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Ensures proper brand compliance briefing and determines which listing assets to provide.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Yes — Amazon (FBA or FBM)</div>
+            <div class="option-item highlight"><span class="opt-marker">B</span> Yes — eBay</div>
+            <div class="option-item"><span class="opt-marker">C</span> Yes — my own website / Shopify</div>
+            <div class="option-item"><span class="opt-marker">D</span> Yes — other marketplace (specify in notes)</div>
+            <div class="option-item"><span class="opt-marker">E</span> No — selling direct (retail / detailing business)</div>
+          </div>
+        </div>
+        <div class="q-note"><strong>Note to form builder:</strong> This can be multi-select checkboxes if the applicant sells on multiple platforms.</div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q24</span>
+          <span class="q-text">Do you agree to honour the Minimum Advertised Price (MAP) policy for the HF1?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+          <span class="badge badge-key">Key Field</span>
+        </div>
+        <div class="q-purpose">MAP compliance is a condition of the wholesale agreement. This question cannot be skipped or answered negatively to proceed.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Yes — I agree not to advertise below the MAP price</div>
+            <div class="option-item"><span class="opt-marker">B</span> I am not familiar with MAP policies — please explain</div>
+            <div class="option-item"><span class="opt-marker">C</span> No — I cannot agree to pricing restrictions</div>
+          </div>
+        </div>
+        <div class="logic-box">
+          <strong>Conditional Logic:</strong> If B → show message: "MAP (Minimum Advertised Price) means you agree not to advertise the product below a set price. This protects the brand and all resellers equally. Our team will explain this fully in your approval email."<br/>
+          If C → show message: "Unfortunately, MAP compliance is a requirement of the McKillans wholesale programme. If you'd like to discuss this further, please email wholesale@mckilllans.com."
+        </div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q25</span>
+          <span class="q-text">Are you interested in receiving monthly reseller insights, product updates, and early access to new McKillans products?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Multiple Choice</span>
+        </div>
+        <div class="q-purpose">Builds the partner email list and tracks opt-in consent for ongoing marketing communications.</div>
+        <div class="q-options">
+          <div class="q-options-title">Answer Options</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">A</span> Yes — add me to the reseller newsletter</div>
+            <div class="option-item"><span class="opt-marker">B</span> Yes — product launches and new SKUs only</div>
+            <div class="option-item"><span class="opt-marker">C</span> No — order communications only</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q26 -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q26</span>
+          <span class="q-text">Is there anything else you'd like us to know about your business or your application?</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-opt">Optional</span>
+          <span class="badge badge-type">Paragraph (Long Answer)</span>
+        </div>
+        <div class="q-purpose">Open field for applicants to add context, link additional storefronts, mention large volume plans, or ask specific questions.</div>
+        <div class="q-note">
+          <strong>Placeholder:</strong> "Feel free to share any additional context — your audience size, previous wholesale experience, questions about the programme, or anything else that helps us process your application."
+        </div>
+      </div>
+
+      <!-- Q27 DECLARATION -->
+      <div class="q-card">
+        <div class="q-header">
+          <span class="q-num">Q27</span>
+          <span class="q-text">Declaration: I confirm that the information I have provided is accurate, and that I am applying for commercial/reseller purposes.</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge badge-req">Required</span>
+          <span class="badge badge-type">Checkbox (Single)</span>
+          <span class="badge badge-key">Must Be Ticked to Submit</span>
+        </div>
+        <div class="q-purpose">Legal confirmation and data accuracy agreement. Required to submit the form.</div>
+        <div class="q-options">
+          <div class="q-options-title">Checkbox Label</div>
+          <div class="option-list">
+            <div class="option-item highlight"><span class="opt-marker">✓</span> I confirm all information is accurate. I understand this is a commercial wholesale application and that my details will be held securely and used only for wholesale programme administration.</div>
+          </div>
+        </div>
+        <div class="q-note"><strong>Note:</strong> In Google Forms, make this a "required" checkbox using the "Required" toggle. It must be ticked to allow form submission.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SETUP GUIDE
+  ════════════════════════════════════ -->
+  <div class="setup-section">
+    <div class="sec-label">Google Forms Setup Guide</div>
+    <div class="sec-title">How to Build This in Google Forms</div>
+    <p class="sec-sub">Step-by-step configuration reference for your team. <strong>Takes approximately 45–60 minutes to set up correctly.</strong></p>
+
+    <div class="setup-grid">
+      <div class="setup-card">
+        <h4>📋 Section Structure in Google Forms</h4>
+        <ul>
+          <li>Use "Add section" to divide the form into the 5 sections above — this shows a progress bar and reduces drop-off</li>
+          <li>Name each section exactly as labelled (Contact & Identity, Selling Platform, etc.)</li>
+          <li>Add a short description to each section explaining what it covers</li>
+          <li>Use "Go to section based on answer" for all conditional logic questions</li>
+        </ul>
+      </div>
+      <div class="setup-card">
+        <h4>🔧 Required Settings</h4>
+        <ul>
+          <li>Settings → Collect email addresses (automatic, not a question)</li>
+          <li>Settings → Limit to 1 response per person</li>
+          <li>Settings → Show progress bar</li>
+          <li>Responses → Link to Google Sheets (create new sheet for auto-logging)</li>
+          <li>Responses → Turn on email notifications for new responses</li>
+        </ul>
+      </div>
+      <div class="setup-card">
+        <h4>📊 Google Sheets Automation</h4>
+        <ul>
+          <li>Link responses to Google Sheets via Responses → Spreadsheet icon</li>
+          <li>Add a "Status" column manually: Pending / Approved / Declined / Follow-Up</li>
+          <li>Add a "Tier Assigned" column</li>
+          <li>Add a "Reviewed By" and "Review Date" column</li>
+          <li>Use conditional formatting: red = Pending, green = Approved</li>
+          <li>Consider Zapier/Make to auto-send approval emails when Status = Approved</li>
+        </ul>
+      </div>
+      <div class="setup-card">
+        <h4>✅ Approval Process Workflow</h4>
+        <ul>
+          <li>Review applications within 24 hours (as advertised)</li>
+          <li>Priority: flag Q16 "Immediately" + Q15 "20+ units" responses first</li>
+          <li>Volume discount flags: auto-tag Q18 = "Yes" and Q15 = D or E</li>
+          <li>Send approval email with: welcome message, pricing sheet, listing assets, agreement PDF</li>
+          <li>WhatsApp number (Q4): use for quick follow-up on high-volume applicants</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       QUESTION SUMMARY TABLE
+  ════════════════════════════════════ -->
+  <div style="margin-top:60px">
+    <div class="sec-label">Quick Reference</div>
+    <div class="sec-title">All 27 Questions at a Glance</div>
+    <p class="sec-sub">Use this to QA your Google Form once built. Every question, its type, and required status at a glance.</p>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <td>#</td>
+          <td>Question</td>
+          <td>Type</td>
+          <td>Status</td>
+          <td>Section</td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Full name</td><td>Short answer</td><td><span class="badge badge-req">Required</span></td><td>1</td></tr>
+        <tr><td>2</td><td>Business / trading name</td><td>Short answer</td><td><span class="badge badge-opt">Optional</span></td><td>1</td></tr>
+        <tr><td>3</td><td>Email address</td><td>Short answer (email)</td><td><span class="badge badge-req">Required</span></td><td>1</td></tr>
+        <tr><td>4</td><td>WhatsApp number</td><td>Short answer</td><td><span class="badge badge-opt">Optional</span></td><td>1</td></tr>
+        <tr><td>5</td><td>Country & region</td><td>Short answer</td><td><span class="badge badge-req">Required</span></td><td>1</td></tr>
+        <tr><td>6</td><td>Social media profiles</td><td>Paragraph</td><td><span class="badge badge-opt">Optional</span></td><td>1</td></tr>
+        <tr><td>7</td><td>How did you hear about us</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>1</td></tr>
+        <tr><td>8</td><td>Selling platforms</td><td>Checkboxes</td><td><span class="badge badge-req">Required</span></td><td>2</td></tr>
+        <tr><td>9</td><td>Business type</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>2</td></tr>
+        <tr><td>10</td><td>Current product category</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>2</td></tr>
+        <tr><td>11</td><td>Storefront URL</td><td>Short answer</td><td><span class="badge badge-opt">Optional</span></td><td>2</td></tr>
+        <tr><td>12</td><td>Selling experience (duration)</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>2</td></tr>
+        <tr><td>13</td><td>Monthly revenue</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>2</td></tr>
+        <tr><td>14</td><td>Preferred wholesale tier</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>3</td></tr>
+        <tr><td>15</td><td>Estimated monthly units</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>3</td></tr>
+        <tr><td>16</td><td>First order timing</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>3</td></tr>
+        <tr><td>17</td><td>Fulfilment method</td><td>Checkboxes</td><td><span class="badge badge-req">Required</span></td><td>3</td></tr>
+        <tr><td>18</td><td>Volume discount interest</td><td>Multiple choice</td><td><span class="badge badge-opt">Optional</span></td><td>3</td></tr>
+        <tr><td>19</td><td>Delivery address</td><td>Paragraph</td><td><span class="badge badge-req">Required</span></td><td>4</td></tr>
+        <tr><td>20</td><td>US or international</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>4</td></tr>
+        <tr><td>21</td><td>Delivery requirements</td><td>Paragraph</td><td><span class="badge badge-opt">Optional</span></td><td>4</td></tr>
+        <tr><td>22</td><td>Preferred payment method</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>4</td></tr>
+        <tr><td>23</td><td>Marketplace listing confirmation</td><td>Checkboxes</td><td><span class="badge badge-req">Required</span></td><td>5</td></tr>
+        <tr><td>24</td><td>MAP policy agreement</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>5</td></tr>
+        <tr><td>25</td><td>Newsletter / updates opt-in</td><td>Multiple choice</td><td><span class="badge badge-req">Required</span></td><td>5</td></tr>
+        <tr><td>26</td><td>Additional notes</td><td>Paragraph</td><td><span class="badge badge-opt">Optional</span></td><td>5</td></tr>
+        <tr><td>27</td><td>Declaration checkbox</td><td>Checkbox (single)</td><td><span class="badge badge-req">Required</span></td><td>5</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <h2>Ready to Build the Form?</h2>
+    <p>Use this blueprint to set up your Google Form in under an hour.<br/>All approved applications get sent to wholesale@mckilllans.com or logged automatically in your linked Google Sheet.</p>
+    <a href="mailto:wholesale@mckilllans.com" class="cta-email">wholesale@mckilllans.com</a>
+  </div>
+
+</div>
+
+<!-- SCROLL TO TOP -->
+<a href="#" class="scroll-top">↑</a>
+
+<script>
+// Toggle sections
+function toggle(header) {
+  const section = header.parentElement;
+  section.classList.toggle('open');
+}
+
+// Progress bar
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const scrollTop = doc.scrollTop || document.body.scrollTop;
+  const scrollHeight = doc.scrollHeight - doc.clientHeight;
+  const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+  document.getElementById('progress').style.width = progress + '%';
+});
+</script>
+</body>
+</html>
